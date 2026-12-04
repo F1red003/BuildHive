@@ -25,8 +25,6 @@ flowchart TB
   end
 ```
 
-[Rendered architecture diagram](docs/diagrams/architecture.svg) is available for readers without Mermaid support.
-
 Read from the developer through the dashboard to the server, then follow the worker and storage connections. PostgreSQL holds scheduler state and artifact metadata. The shared workspace volume holds archives, logs, and temporary build files. The server copies validated outputs into a separate artifact volume mounted only by the server; workers have no mount for it. Workers authenticate to the API and still need shared workspace paths in the current design.
 
 ## The Maven pipeline

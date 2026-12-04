@@ -55,3 +55,8 @@ desktop.ini
 # Local worker credentials
 .env
 .env.*
+
+# Local project materials
+/docs/
+/BUILDHIVE_ENGINEERING_TRACKER.md
+/LOCAL_APPDATA_FONTCONFIG_CACHE/
